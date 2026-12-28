@@ -1,0 +1,675 @@
+{
+  "1": {
+    "http": 200,
+    "url": "https://github.com/deucebucket/infamous-xpp-textures",
+    "title": "GitHub - deucebucket/infamous-xpp-textures: inFAMOUS 1 (PS3) XPP/PSARC asset toolkit: extract textures to PNG and encode back to XPP, rebuild install PSARCs and"
+  },
+  "1repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/deucebucket/infamous-xpp-textures",
+    "title": "",
+    "repo": "deucebucket/infamous-xpp-textures",
+    "license": "CC0-1.0",
+    "archived": false,
+    "sha": null
+  },
+  "4": {
+    "http": 200,
+    "url": "https://aluigi.altervista.org/quickbms.htm",
+    "title": "Luigi Auriemma"
+  },
+  "5": {
+    "http": 200,
+    "url": "https://www.7-zip.org/",
+    "title": "7-Zip"
+  },
+  "5pkg": {
+    "http": 200,
+    "url": "https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/7/7zip/7zip",
+    "title": "",
+    "packages": [
+      "26.02",
+      "26.03",
+      "26.04",
+      "26.05",
+      "26.06"
+    ]
+  },
+  "6": {
+    "url": "https://mh-nexus.de/en/hxd/",
+    "error": "HTTP Error 502: Bad Gateway"
+  },
+  "6pkg": {
+    "http": 200,
+    "url": "https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/m/MHNexus/HxD",
+    "title": "",
+    "packages": [
+      ".validation",
+      "2.5"
+    ]
+  },
+  "7": {
+    "http": 200,
+    "url": "https://github.com/WerWolv/ImHex/releases",
+    "title": "Releases \u00b7 WerWolv/ImHex \u00b7 GitHub"
+  },
+  "7repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/WerWolv/ImHex",
+    "title": "",
+    "repo": "WerWolv/ImHex",
+    "license": "GPL-2.0",
+    "archived": false,
+    "sha": null
+  },
+  "7pkg": {
+    "http": 200,
+    "url": "https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/w/WerWolv/ImHex",
+    "title": "",
+    "packages": [
+      "1.37.2",
+      "1.37.3",
+      "1.37.4",
+      "1.38.0",
+      "1.38.1"
+    ]
+  },
+  "8": {
+    "http": 200,
+    "url": "https://www.sweetscape.com/download/",
+    "title": "SweetScape Software Inc - Downloads - Hex Editor Download"
+  },
+  "9": {
+    "http": 200,
+    "url": "https://kaitai.io/",
+    "title": "Kaitai Struct: declarative binary format parsing language"
+  },
+  "10": {
+    "http": 200,
+    "url": "https://hexfiend.com/",
+    "title": "Hex Fiend, a fast and clever hex editor for macOS"
+  },
+  "11": {
+    "http": 200,
+    "url": "https://github.com/ReFirmLabs/binwalk",
+    "title": "GitHub - ReFirmLabs/binwalk: Firmware Analysis Tool \u00b7 GitHub"
+  },
+  "11repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/ReFirmLabs/binwalk",
+    "title": "",
+    "repo": "ReFirmLabs/binwalk",
+    "license": "MIT",
+    "archived": false,
+    "sha": null
+  },
+  "12": {
+    "http": 200,
+    "url": "https://www.cjmweb.net/vbindiff/",
+    "title": "VBinDiff - Visual Binary Diff"
+  },
+  "13": {
+    "http": 200,
+    "url": "https://www.scootersoftware.com/",
+    "title": "Scooter Software - Home of Beyond Compare"
+  },
+  "14": {
+    "http": 200,
+    "url": "https://github.com/horsicq/Detect-It-Easy/releases",
+    "title": "Releases \u00b7 horsicq/Detect-It-Easy \u00b7 GitHub"
+  },
+  "14repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/horsicq/Detect-It-Easy",
+    "title": "",
+    "repo": "horsicq/Detect-It-Easy",
+    "license": "MIT",
+    "archived": false,
+    "sha": null
+  },
+  "15": {
+    "url": "https://www.gnu.org/software/binutils/",
+    "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+  },
+  "16": {
+    "http": 200,
+    "url": "https://github.com/NationalSecurityAgency/ghidra/releases",
+    "title": "Releases \u00b7 NationalSecurityAgency/ghidra \u00b7 GitHub"
+  },
+  "16repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/NationalSecurityAgency/ghidra",
+    "title": "",
+    "repo": "NationalSecurityAgency/ghidra",
+    "license": "Apache-2.0",
+    "archived": false,
+    "sha": null
+  },
+  "17": {
+    "http": 200,
+    "url": "https://hex-rays.com/ida-free",
+    "title": "IDA Free: Disassembler &amp; Decompiler at No Cost"
+  },
+  "18": {
+    "http": 200,
+    "url": "https://binary.ninja/",
+    "title": "Binary Ninja"
+  },
+  "19": {
+    "http": 200,
+    "url": "https://github.com/radareorg/radare2",
+    "title": "GitHub - radareorg/radare2: UNIX-like reverse engineering framework and command-line toolset \u00b7 GitHub"
+  },
+  "19repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/radareorg/radare2",
+    "title": "",
+    "repo": "radareorg/radare2",
+    "license": "NOASSERTION",
+    "archived": false,
+    "sha": null
+  },
+  "20": {
+    "http": 200,
+    "url": "https://cutter.re/",
+    "title": "Cutter"
+  },
+  "21": {
+    "http": 200,
+    "url": "https://rizin.re/",
+    "title": "Rizin"
+  },
+  "22": {
+    "url": "https://www.gnu.org/software/gdb/",
+    "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+  },
+  "23": {
+    "http": 200,
+    "url": "https://github.com/capstone-engine/capstone",
+    "title": "GitHub - capstone-engine/capstone: Capstone disassembly/disassembler framework for ARM, ARM64 (ARMv8), Alpha, BPF, Ethereum VM, HPPA, LoongArch, M68K, M680X, Mi"
+  },
+  "23repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/capstone-engine/capstone",
+    "title": "",
+    "repo": "capstone-engine/capstone",
+    "license": null,
+    "archived": false,
+    "sha": null
+  },
+  "24": {
+    "http": 200,
+    "url": "https://llvm.org/",
+    "title": "The LLVM Compiler Infrastructure Project"
+  },
+  "25": {
+    "http": 200,
+    "url": "https://github.com/LaurieWired/GhidraMCP",
+    "title": "GitHub - LaurieWired/GhidraMCP: MCP Server for Ghidra \u00b7 GitHub"
+  },
+  "25repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/LaurieWired/GhidraMCP",
+    "title": "",
+    "repo": "LaurieWired/GhidraMCP",
+    "license": "Apache-2.0",
+    "archived": false,
+    "sha": null
+  },
+  "26": {
+    "url": "https://rpcs3.net/download",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "27": {
+    "http": 200,
+    "url": "https://www.cheatengine.org/",
+    "title": "Cheat Engine"
+  },
+  "28": {
+    "http": 200,
+    "url": "https://systeminformer.io/",
+    "title": "System Informer"
+  },
+  "29": {
+    "http": 200,
+    "url": "https://learn.microsoft.com/en-us/sysinternals/downloads/procmon",
+    "title": "Process Monitor - Sysinternals | Microsoft Learn"
+  },
+  "30": {
+    "http": 200,
+    "url": "https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer",
+    "title": "Process Explorer - Sysinternals | Microsoft Learn"
+  },
+  "31": {
+    "http": 200,
+    "url": "https://learn.microsoft.com/en-us/sysinternals/downloads/vmmap",
+    "title": "VMMap - Sysinternals | Microsoft Learn"
+  },
+  "32": {
+    "http": 200,
+    "url": "https://x64dbg.com/",
+    "title": "x64dbg"
+  },
+  "33": {
+    "http": 200,
+    "url": "https://renderdoc.org/",
+    "title": "RenderDoc"
+  },
+  "33pkg": {
+    "url": "https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/r/RenderDoc/RenderDoc",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "34": {
+    "http": 200,
+    "url": "https://ninjaripper.com/",
+    "title": "Ninja Ripper Official Website"
+  },
+  "35": {
+    "http": 200,
+    "url": "https://developer.nvidia.com/nsight-graphics",
+    "title": "NVIDIA Nsight Graphics | NVIDIA Developer"
+  },
+  "36": {
+    "http": 200,
+    "url": "https://github.com/LunarG/gfxreconstruct",
+    "title": "GitHub - LunarG/gfxreconstruct: Graphics API Capture and Replay Tools for Reconstructing Graphics Application Behavior \u00b7 GitHub"
+  },
+  "36repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/LunarG/gfxreconstruct",
+    "title": "",
+    "repo": "LunarG/gfxreconstruct",
+    "license": "NOASSERTION",
+    "archived": false,
+    "sha": null
+  },
+  "37": {
+    "http": 200,
+    "url": "https://vulkan.lunarg.com/",
+    "title": "LunarXchange"
+  },
+  "38": {
+    "http": 200,
+    "url": "https://github.com/apitrace/apitrace",
+    "title": "GitHub - apitrace/apitrace: Tools for tracing OpenGL, Direct3D, and other graphics APIs \u00b7 GitHub"
+  },
+  "38repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/apitrace/apitrace",
+    "title": "",
+    "repo": "apitrace/apitrace",
+    "license": "MIT",
+    "archived": false,
+    "sha": null
+  },
+  "39": {
+    "url": "https://rpcs3.net/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "40": {
+    "url": "https://www.blender.org/download/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "40pkg": {
+    "http": 200,
+    "url": "https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/b/BlenderFoundation/Blender",
+    "title": "",
+    "packages": [
+      "5.2.2",
+      "5.2.3",
+      "5.3.0",
+      "5.3.1",
+      "LTS"
+    ]
+  },
+  "41": {
+    "http": 200,
+    "url": "https://richwhitehouse.com/index.php?content=inc_projects.php",
+    "title": "Rich Whitehouse"
+  },
+  "42": {
+    "http": 200,
+    "url": "https://www.meshlab.net/",
+    "title": "MeshLab"
+  },
+  "43": {
+    "http": 200,
+    "url": "https://www.cloudcompare.org/",
+    "title": "CloudCompare - Open Source project"
+  },
+  "44": {
+    "http": 200,
+    "url": "https://github.com/assimp/assimp",
+    "title": "GitHub - assimp/assimp: The official Open-Asset-Importer-Library Repository. Loads 40+ 3D-file-formats into one unified and clean data structure. \u00b7 GitHub"
+  },
+  "44repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/assimp/assimp",
+    "title": "",
+    "repo": "assimp/assimp",
+    "license": "NOASSERTION",
+    "archived": false,
+    "sha": null
+  },
+  "45": {
+    "http": 200,
+    "url": "https://www.open3d.org/",
+    "title": "Open3D &#8211; A Modern Library for 3D Data Processing"
+  },
+  "46": {
+    "http": 200,
+    "url": "https://github.com/mikedh/trimesh",
+    "title": "GitHub - mikedh/trimesh: Python library for loading and using triangular meshes. \u00b7 GitHub"
+  },
+  "46repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/mikedh/trimesh",
+    "title": "",
+    "repo": "mikedh/trimesh",
+    "license": "MIT",
+    "archived": false,
+    "sha": null
+  },
+  "47": {
+    "http": 200,
+    "url": "https://godotengine.org/download/windows/",
+    "title": "Download for Windows \u2013 Godot Engine"
+  },
+  "48": {
+    "http": 200,
+    "url": "https://gltf-transform.dev/",
+    "title": "glTF Transform"
+  },
+  "49": {
+    "http": 200,
+    "url": "https://github.com/zeux/meshoptimizer",
+    "title": "GitHub - zeux/meshoptimizer: Mesh optimization library that makes meshes smaller and faster to render \u00b7 GitHub"
+  },
+  "49repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/zeux/meshoptimizer",
+    "title": "",
+    "repo": "zeux/meshoptimizer",
+    "license": "MIT",
+    "archived": false,
+    "sha": null
+  },
+  "50": {
+    "http": 200,
+    "url": "https://www.gimp.org/downloads/",
+    "title": "GIMP - Downloads"
+  },
+  "50pkg": {
+    "http": 200,
+    "url": "https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/g/GIMP/GIMP",
+    "title": "",
+    "packages": [
+      "2",
+      "3.2.4",
+      "3.2.6",
+      "3",
+      "Nightly"
+    ]
+  },
+  "51": {
+    "http": 200,
+    "url": "https://paint.net/",
+    "title": "Paint.NET - Free Software for Digital Photo Editing"
+  },
+  "52": {
+    "http": 200,
+    "url": "https://krita.org/",
+    "title": "https://krita.org/en/"
+  },
+  "53": {
+    "http": 200,
+    "url": "https://github.com/microsoft/DirectXTex/releases",
+    "title": "Releases \u00b7 microsoft/DirectXTex \u00b7 GitHub"
+  },
+  "53repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/microsoft/DirectXTex",
+    "title": "",
+    "repo": "microsoft/DirectXTex",
+    "license": "MIT",
+    "archived": false,
+    "sha": null
+  },
+  "54": {
+    "http": 200,
+    "url": "https://developer.nvidia.com/texture-tools-exporter",
+    "title": "Texture Tools Exporter | NVIDIA Developer"
+  },
+  "55": {
+    "http": 200,
+    "url": "https://github.com/GPUOpen-Tools/compressonator",
+    "title": "GitHub - GPUOpen-Tools/compressonator: Tool suite for Texture and 3D Model Compression, Optimization and Analysis using CPUs, GPUs and APUs \u00b7 GitHub"
+  },
+  "55repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/GPUOpen-Tools/compressonator",
+    "title": "",
+    "repo": "GPUOpen-Tools/compressonator",
+    "license": null,
+    "archived": false,
+    "sha": null
+  },
+  "56": {
+    "http": 200,
+    "url": "https://developer.imaginationtech.com/solutions/pvrtextool/",
+    "title": "PVRTexTool - Imagination Developers"
+  },
+  "57": {
+    "http": 200,
+    "url": "https://imagemagick.org/",
+    "title": "ImageMagick | Mastering Digital Image Alchemy"
+  },
+  "58": {
+    "http": 200,
+    "url": "https://www.codeandweb.com/texturepacker",
+    "title": "TexturePacker - Create Sprite Sheets for your game!"
+  },
+  "59": {
+    "http": 200,
+    "url": "https://github.com/bulletphysics/bullet3",
+    "title": "GitHub - bulletphysics/bullet3: Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine "
+  },
+  "59repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/bulletphysics/bullet3",
+    "title": "",
+    "repo": "bulletphysics/bullet3",
+    "license": "NOASSERTION",
+    "archived": false,
+    "sha": null
+  },
+  "60": {
+    "http": 200,
+    "url": "https://github.com/NVIDIA-Omniverse/PhysX",
+    "title": "GitHub - NVIDIA-Omniverse/PhysX: NVIDIA PhysX SDK \u00b7 GitHub"
+  },
+  "60repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/NVIDIA-Omniverse/PhysX",
+    "title": "",
+    "repo": "NVIDIA-Omniverse/PhysX",
+    "license": "BSD-3-Clause",
+    "archived": false,
+    "sha": null
+  },
+  "61": {
+    "http": 200,
+    "url": "https://github.com/jrouwe/JoltPhysics",
+    "title": "GitHub - jrouwe/JoltPhysics: A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. U"
+  },
+  "61repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/jrouwe/JoltPhysics",
+    "title": "",
+    "repo": "jrouwe/JoltPhysics",
+    "license": "MIT",
+    "archived": false,
+    "sha": null
+  },
+  "62": {
+    "http": 200,
+    "url": "https://pybullet.org/",
+    "title": "Bullet Real-Time Physics Simulation | Home of Bullet and PyBullet: physics simulation for games, visual effects, robotics and reinforcement learning."
+  },
+  "63": {
+    "http": 200,
+    "url": "https://github.com/vgmstream/vgmstream/releases",
+    "title": "Releases \u00b7 vgmstream/vgmstream \u00b7 GitHub"
+  },
+  "63repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/vgmstream/vgmstream",
+    "title": "",
+    "repo": "vgmstream/vgmstream",
+    "license": "NOASSERTION",
+    "archived": false,
+    "sha": null
+  },
+  "64": {
+    "http": 200,
+    "url": "https://www.audacityteam.org/",
+    "title": "Audacity | Free, Open Source Audio Editor and Recorder"
+  },
+  "65": {
+    "http": 200,
+    "url": "https://ffmpeg.org/download.html",
+    "title": "Download FFmpeg"
+  },
+  "66": {
+    "http": 200,
+    "url": "https://www.foobar2000.org/",
+    "title": "foobar2000"
+  },
+  "67": {
+    "http": 200,
+    "url": "https://mediaarea.net/en/MediaInfo",
+    "title": "MediaInfo"
+  },
+  "68": {
+    "http": 200,
+    "url": "https://www.python.org/downloads/",
+    "title": "Download Python | Python.org"
+  },
+  "69": {
+    "http": 200,
+    "url": "https://code.visualstudio.com/",
+    "title": "Visual Studio Code - Build what comes next"
+  },
+  "69pkg": {
+    "http": 200,
+    "url": "https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/m/Microsoft/VisualStudioCode",
+    "title": "",
+    "packages": [
+      "1.99.1",
+      "1.99.2",
+      "1.99.3",
+      "CLI",
+      "Insiders"
+    ]
+  },
+  "70": {
+    "http": 200,
+    "url": "https://visualstudio.microsoft.com/vs/community/",
+    "title": "Free IDE and Developer Tools &#8211; Visual Studio Community"
+  },
+  "71": {
+    "http": 200,
+    "url": "https://git-scm.com/",
+    "title": "Git"
+  },
+  "71pkg": {
+    "http": 200,
+    "url": "https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/g/Git/Git",
+    "title": "",
+    "packages": [
+      "2.56.0.3",
+      "2.56.0.4",
+      "2.56.0",
+      "2.56.1.2",
+      "2.56.1"
+    ]
+  },
+  "72": {
+    "http": 200,
+    "url": "https://github.com/apps/desktop",
+    "title": "GitHub Desktop | Simple collaboration from your desktop \u00b7 GitHub"
+  },
+  "72repo": {
+    "url": "https://api.github.com/repos/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "73": {
+    "url": "https://cmake.org/download/",
+    "error": "<urlopen error timed out>"
+  },
+  "73pkg": {
+    "http": 200,
+    "url": "https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/k/Kitware/CMake",
+    "title": "",
+    "packages": [
+      "4.4.1",
+      "4.4.2",
+      "4.4.3",
+      "4.4.4",
+      "4.5.2"
+    ]
+  },
+  "74": {
+    "http": 200,
+    "url": "https://dotnet.microsoft.com/en-us/download",
+    "title": "Download .NET (Linux, macOS, and Windows) | .NET"
+  },
+  "75": {
+    "http": 200,
+    "url": "https://rustup.rs/",
+    "title": "rustup.rs - The Rust toolchain installer"
+  },
+  "76": {
+    "http": 200,
+    "url": "https://github.com/construct/construct",
+    "title": "GitHub - construct/construct: Construct: Declarative data structures for python that allow symmetric parsing and building \u00b7 GitHub"
+  },
+  "76repo": {
+    "http": 200,
+    "url": "https://api.github.com/repos/construct/construct",
+    "title": "",
+    "repo": "construct/construct",
+    "license": "NOASSERTION",
+    "archived": false,
+    "sha": null
+  },
+  "77": {
+    "http": 200,
+    "url": "https://numpy.org/",
+    "title": "NumPy"
+  },
+  "78": {
+    "http": 200,
+    "url": "https://python-pillow.org/",
+    "title": "Python Pillow"
+  },
+  "79": {
+    "http": 200,
+    "url": "https://doc.qt.io/qtforpython-6/",
+    "title": "Qt for Python"
+  },
+  "80": {
+    "http": 200,
+    "url": "https://jupyter.org/install",
+    "title": "Project Jupyter | Installing Jupyter"
+  },
+  "commit": {
+    "http": 200,
+    "url": "https://api.github.com/repos/deucebucket/infamous-xpp-textures/commits/1dc6a7f5f6a7b664fe654d65476d45bd09cc6b98",
+    "title": "if1-tex",
+    "repo": null,
+    "license": null,
+    "archived": null,
+    "sha": "1dc6a7f5f6a7b664fe654d65476d45bd09cc6b98"
+  }
+}
